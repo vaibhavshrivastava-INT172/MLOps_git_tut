@@ -5,3 +5,5 @@ print(a)
 print(b)
 
 d = "Third"
+
+print(d)
